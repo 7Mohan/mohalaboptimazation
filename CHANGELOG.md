@@ -3,6 +3,33 @@
 Download the latest signed APK from [Releases](../../releases/latest).
 Any APK from another source is unofficial.
 
+## v1.8.0 — December 1, 2026
+
+### Moha Lab now works through MohaLab Bridge
+MohaLab Bridge is a free app by the same developer. It starts with Wireless debugging (no computer needed), can start by itself after a restart, and gives Moha Lab its permissions in one step. Shizuku and other ADB apps are no longer used. Your saved tweaks are kept. Root and the one-time USB grant still work.
+
+- Moha Lab can install and update MohaLab Bridge for you, checked against Bridge's official signature.
+- Help test MohaLab Bridge on Google Play: the MohaLab Bridge sheet in Moha Lab has the test group link.
+
+### New
+- **Updates inside the app:** a new version downloads in Moha Lab and is checked against Moha Lab's signature before it installs. With MohaLab Bridge it installs in one step.
+- **Screen recording rebuilt:** uses Android's own capture and the phone's video chip. Records the game's sound on Android 10+, picks quality and frame rate from what the phone supports, and has no 3-minute limit.
+- **Auto game mode, Heat alert, Playtime** and **quick settings tiles** (Boost, Game DND, Competitive).
+- **Touch Claw** in the Boost panel: place as many fingers as you play with (up to 10) on the game itself, test them, and follow a hand the first time. Claw setup also turns off magnification by triple tap, and the one-handed and Assistant swipes, where they are on.
+- **MohaLab Boost:** a new intro with its own sound the first time you open the panel in a game, showing each background app as Android stops it and the space really freed. A redesigned panel with the game's name and a live FPS, CPU, GPU, battery and RAM strip. Boost remembers each game's panel, and Clean can close background apps while keeping the ones you choose.
+- **Root:** a Root max preset in game profiles and a Root max mode in the Boost panel (CPU and GPU at full clock, put back when you leave).
+
+### Improved
+- **Game Mode:** Balanced, Performance and Battery for every game on Android 14 and newer; Performance and Battery no longer appear and disappear.
+- **Games:** the whole page scrolls, and each game shows its real profile status. Focus Launch also applies the profile's brightness and sync choices.
+- **Smart trigger** is set up on a frozen picture of the game, with a hand that shows each step. Game presets are in the game window, and small windows can be switched for the Boost shortcut apps.
+- Tweaks your phone cannot use now say why before you tap, and Boost dims tools that need MohaLab Bridge.
+- Smoother scrolling, and green buttons and switches are see-through green glass.
+
+### Fixed
+- An error after leaving a screen while a task ran.
+- A rare crash when a card closed while pressed.
+
 ## v1.7.0 — November 15, 2026
 
 ### Moha Lab in your language
