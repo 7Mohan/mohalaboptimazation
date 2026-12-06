@@ -3,7 +3,7 @@
 Download the latest signed APK from [Releases](../../releases/latest).
 Any APK from another source is unofficial.
 
-## v1.8.1 — December 2026
+## v1.8.1 — December 6, 2026
 
 ### New
 - **Rapid touch stick:** a faster joystick for the game. Pick its ring look (Classic, Neon, Gradient, Turn signal or Strobe), place the ring and its catch box on the game, and set its strength and knob size. The push is measured from the ring's centre, so a thumb anywhere in the box moves the stick at once. Unlocked with a code from @Mohalab_bot.
