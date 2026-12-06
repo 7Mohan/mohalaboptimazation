@@ -3,6 +3,32 @@
 Download the latest signed APK from [Releases](../../releases/latest).
 Any APK from another source is unofficial.
 
+## v1.8.1 — December 2026
+
+### New
+- **Rapid touch stick:** a faster joystick for the game. Pick its ring look (Classic, Neon, Gradient, Turn signal or Strobe), place the ring and its catch box on the game, and set its strength and knob size. The push is measured from the ring's centre, so a thumb anywhere in the box moves the stick at once. Unlocked with a code from @Mohalab_bot.
+- **Rapid fire:** taps a fire button for you at the speed you set. Online games can count it as a macro, so try it in training first.
+- Each game keeps its own Rapid fire, joystick and Touch Claw settings.
+- **Liquid glass look** with a design picker: Liquid, Bridge glass, Clear, Smooth or Gaming. The Boost panel and FPS meter can use Bridge glass too.
+- **Screen resolution for each game**, put back when you leave it.
+- **Voice changer** for rooted phones, in the Boost panel. Not yet tested on many rooted phones.
+- **Wi-Fi high-performance lock** in the game panel.
+- **Graphics test**, and **Unlock Game Frame Rate** on Android 15 and newer.
+
+### Improved
+- **Recording:** a timer and stop button, Super smooth, frame rate choice and sound kept in sync.
+- The Boost panel opens in every game and from any app, and comes back after an app lock screen.
+- Works on Android 7.0 and newer.
+- **Moha Lab opens without MohaLab Bridge again**, as in 1.7. Tweaks and Boost tools that need MohaLab Bridge or Shizuku say so; everything else works right away. Rooted phones (Magisk, KernelSU, APatch) need neither.
+- **Shizuku works again.** MohaLab Bridge stays the recommended way: it starts without a computer and can start by itself after a restart.
+- The Boost panel opens in games without MohaLab Bridge again, with the tools that need it dimmed.
+- Optimize shows whether Moha Lab runs through MohaLab Bridge or Shizuku, and the two tweaks Android turns off at a restart say how each one puts them back.
+
+### Fixed
+- Phones running both Shizuku and MohaLab Bridge no longer get stuck until Bridge's data is cleared.
+- On Xiaomi, Redmi and POCO, a tweak Android blocks now says to turn on **USB debugging (Security settings)** in Developer options instead of showing an error.
+- Deep Sleep with no rarely used apps is no longer reported as a problem.
+
 ## v1.8.0 — December 1, 2026
 
 ### Moha Lab now works through MohaLab Bridge
