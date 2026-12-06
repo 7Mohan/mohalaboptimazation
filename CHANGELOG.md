@@ -3,6 +3,17 @@
 Download the latest signed APK from [Releases](../../releases/latest).
 Any APK from another source is unofficial.
 
+## v1.8.2 — December 7, 2026
+
+### Improved
+- **Rapid touch stick answers faster:** its middle is where your thumb lands, so a resting thumb stands still, and a short push runs. No extra smoothing between your thumb and the game.
+
+### Fixed
+- Rapid touch stick no longer blocks scrolling or taps in the Boost panel, or game buttons near the stick.
+- Rapid fire stops when you turn it off; the stick keeps working if it is on.
+- Phones whose normal screen is 720p get more resolution choices for each game, not only 540p.
+- Voice changer works on KernelSU and APatch after a restart.
+
 ## v1.8.1 — December 6, 2026
 
 ### New
