@@ -3,6 +3,31 @@
 Download the latest signed APK from [Releases](../../releases/latest).
 Any APK from another source is unofficial.
 
+## v1.9.0 — December 27, 2026
+
+### New
+- **Moha Lab Pro:** Rapid fire Pro, Rapid touch stick Pro, Hold button, Palm guard, Ghost touch filter and HD recording. Each costs $1.50 for 30 days, or all six $6.99, paid through SifaloPay (EVC Plus, Zaad, Sahal, Jeeb, eDahab, Premier Wallet or card) from the Pro card on Home. Every phone can try them free for 3 days, once. A reminder comes 3 days before a feature ends.
+- **Pass code:** every payment and the free trial give one, with Copy and Save as PDF. It brings Pro back after a reinstall or on another phone. Lost it? Send @Mohalab_bot the number that paid.
+- **Smooth Motion** (free, Android 14 and newer, early test): Moha Lab makes extra frames between the game's own, so a 30 or 45 FPS game looks smoother on a 60, 90 or 120 Hz screen. In Tools. It costs some battery and heat, and fast moves can smear.
+- **Auto game mode:** freeze background apps while you play (each app gets its own setting back when you leave), compile the game once after you leave it, and a list of apps never to stop or freeze.
+- **Hide Moha Lab on screen:** one row in the game panel hides the handle, FPS meter and recording timer; a small green dot brings them back. A switch chooses whether the FPS meter shows while you record.
+- **Game panel:** volume keys as game buttons (MohaLab Bridge or root), Footstep amplifier and Touch boost.
+- **Tools:** 120 FPS unlock (rooted phones) and iPad view. Both are at your own risk: some games may ban a changed phone model or screen shape.
+- **New tweaks without root:** No Background Compaction, Freeze Background Apps, Freeze Background Apps Sooner, Frame-Time Hints, Earlier CPU Boost, High Refresh in Any Light, Stay on Weak Wi-Fi, Fewer Wi-Fi Scans and Touch Sounds Off.
+- **New tweaks for rooted phones:** Bigger Network Buffers, Keep File Cache, Free Memory Reserve and Smoother File Writing.
+- **Recording settings:** 480p to 1440p or screen size, bit rate (above 24 Mbit/s with Pro), H.265 where the phone has it, and sound quality. Instant replay saves the last 30 seconds (Pro).
+- The Moha Lab 1.8 design is back as a choice in Settings, App design.
+
+### Improved
+- **Rapid touch stick is free for everyone** up to Medium strength. Members with a code from the Telegram group keep every strength.
+- Rapid touch stick no longer walks you backward on its own in games whose joystick stays in place, and reaches full speed backward and sideways near the screen edge.
+- Screen recording starts on more phones, and keeps recording when a game blocks its sound.
+- Voice changer shows only on rooted phones, where it works, and now works in more games.
+- Smoother pages and panels, a lighter panel on low-end phones, and shorter texts.
+
+### Fixed
+- The FPS meter no longer blinks back after you hide it.
+
 ## v1.8.2 — December 7, 2026
 
 ### Improved
