@@ -3,6 +3,24 @@
 Download the latest signed APK from [Releases](../../releases/latest).
 Any APK from another source is unofficial.
 
+## v1.9.1 — December 28, 2026
+
+### New
+- **Pro gifts:** when Moha Lab gives everyone free Pro days (for Eid, or a thank-you when the community reaches a goal), the gift opens with an animation on Home, or from Messages. Tap Collect. Each phone collects a gift once, on top of any days it has.
+- **Share my setup with a friend** (Settings, Manage Local Data): the tweaks that are on, game profiles, MohaLab Boost and game panel setups in one file. Your friend adds it with Choose backup file. Nothing personal goes in it, and Pro settings only work for someone with Pro.
+- **Rapid touch stick Pro:** new Ultra strength, up to 5x.
+- **Smooth Motion:** Sharp picture keeps edges cleaner on fast moves, and Light mode makes frames at 720p for less heat and battery.
+
+### Changed
+- Volume keys as game buttons is now a Pro feature. All seven Pro features cost $7.99; one is $1.50 for 30 days.
+- Free: Rapid fire up to 5 taps a second and Rapid touch stick at Mild. A code from the Telegram group now gives the same as free.
+- A clearer Pro page: the all-seven offer with its real saving, and what free and Pro give side by side.
+
+### Fixed
+- Paying by card no longer asks for a phone number. Keep your pass code from the Pro page (Copy code or Save as PDF).
+- Rapid touch stick takes only one thumb at a time.
+- Other apps can no longer make Moha Lab apply a preset without you.
+
 ## v1.9.0 — December 27, 2026
 
 ### New
